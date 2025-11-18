@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku Solver</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="slider-container">
+        <div class="slider-wrapper">
+            <!-- Input Screen -->
+            <div class="slide active" id="input-screen">
+                <h1>🧩 Sudoku Solver</h1>
+                <div class="panel">
+                    <h2>Enter Your Sudoku</h2>
+                    <div id="board"></div>
+                    <button id="solveBtn">Solve Sudoku</button>
+                </div>
+                <div class="footer">
+                    Enter numbers 1-9 in the grid, then click "Solve Sudoku"
+                </div>
+            </div>
+
+            <!-- Solution Screen -->
+            <div class="slide" id="solution-screen">
+                <h1>✅ Solved Sudoku</h1>
+                <div class="panel">
+                    <h2>Solution</h2>
+                    <div id="solution"></div>
+                    <button id="backBtn">Solve Another</button>
+                </div>
+                <div class="footer">
+                    Your sudoku has been solved!
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
